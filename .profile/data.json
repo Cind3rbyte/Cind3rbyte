@@ -1,5 +1,5 @@
 {
- "key": "faeca403",
+ "key": "e06685a0",
  "stars": 3,
  "contributions": 52,
  "repos": 8,
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
