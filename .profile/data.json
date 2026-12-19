@@ -1,5 +1,5 @@
 {
- "key": "69866cba",
+ "key": "ed15e99",
  "stars": 3,
  "contributions": 52,
  "repos": 8,
@@ -134,9 +134,13 @@
    {
     "c": 0,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {
