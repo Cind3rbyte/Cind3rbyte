@@ -1,13 +1,17 @@
 {
- "key": "d86def3f",
+ "key": "2688f7c6",
  "stars": 3,
- "contributions": 52,
- "repos": 8,
+ "contributions": 54,
+ "repos": 9,
  "followers": 0,
  "languages": [
   [
    "TypeScript",
    598789
+  ],
+  [
+   "HTML",
+   368626
   ],
   [
    "C#",
@@ -16,10 +20,6 @@
   [
    "Swift",
    165117
-  ],
-  [
-   "HTML",
-   76161
   ],
   [
    "JavaScript",
@@ -127,7 +127,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 24,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
@@ -157,6 +157,15 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "goodnight-ranch-jagdkarte",
+   "url": "https://github.com/Cind3rbyte/goodnight-ranch-jagdkarte",
+   "text": "Interaktive Karte für die Goodnight Ranch in theHunter: Call of the Wild (inoffizielle Fan-Seite)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
