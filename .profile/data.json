@@ -1,7 +1,7 @@
 {
- "key": "2688f7c6",
+ "key": "c2ed7c37",
  "stars": 3,
- "contributions": 54,
+ "contributions": 59,
  "repos": 9,
  "followers": 0,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "HTML",
-   368626
+   374667
   ],
   [
    "C#",
@@ -129,14 +129,18 @@
    {
     "c": 2,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -162,7 +166,7 @@
   {
    "name": "goodnight-ranch-jagdkarte",
    "url": "https://github.com/Cind3rbyte/goodnight-ranch-jagdkarte",
-   "text": "Interaktive Karte für die Goodnight Ranch in theHunter: Call of the Wild (inoffizielle Fan-Seite)",
+   "text": "Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild (inoffizielle Fan-Seite)",
    "fork": false,
    "stars": 0,
    "language": "HTML",
