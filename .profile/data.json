@@ -1,8 +1,8 @@
 {
- "key": "c2ed7c37",
+ "key": "a90dcb3e",
  "stars": 3,
- "contributions": 59,
- "repos": 9,
+ "contributions": 63,
+ "repos": 10,
  "followers": 0,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "HTML",
-   374667
+   411474
   ],
   [
    "C#",
@@ -132,7 +132,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 9,
     "day": 25,
     "today": true
    },
@@ -166,6 +166,15 @@
   {
    "name": "goodnight-ranch-jagdkarte",
    "url": "https://github.com/Cind3rbyte/goodnight-ranch-jagdkarte",
+   "text": "Leitet alte Links zur COTW Map weiter. Forwards old links to COTW Map.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "cotwmap",
+   "url": "https://github.com/Cind3rbyte/cotwmap",
    "text": "Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild (inoffizielle Fan-Seite)",
    "fork": false,
    "stars": 0,
